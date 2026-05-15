@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+
+    <session-factory>
+
+        <!-- PostgreSQL Driver -->
+
+        <property name="hibernate.connection.driver_class">
+            org.postgresql.Driver
+        </property>
+
+        <!-- DB URL -->
+
+        <property name="hibernate.connection.url">
+            jdbc:postgresql://localhost:5432/hibernatedb
+        </property>
+
+        <!-- Username -->
+
+        <property name="hibernate.connection.username">
+            postgres
+        </property>
+
+        <!-- Password -->
+
+        <property name="hibernate.connection.password">
+            0000
+        </property>
+
+        <!-- PostgreSQL Dialect -->
+
+        <property name="hibernate.dialect">
+            org.hibernate.dialect.PostgreSQLDialect
+        </property>
+
+        <!-- Show SQL -->
+
+        <property name="hibernate.show_sql">
+            true
+        </property>
+
+        <!-- Auto Create Table -->
+
+        <property name="hibernate.hbm2ddl.auto">
+            update
+        </property>
+
+        <!-- Entity Mapping -->
+
+        <mapping class="com.entity.Student"/>
+
+    </session-factory>
+
+</hibernate-configuration>
